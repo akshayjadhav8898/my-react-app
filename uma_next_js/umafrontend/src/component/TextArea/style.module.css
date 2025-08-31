@@ -1,0 +1,37 @@
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  min-width: 10rem;
+  max-width: 25rem;
+  justify-content: center;
+  position: relative;
+  align-items: center;
+}
+.title {
+  font-size: 12px;
+}
+
+.input,
+.hidden {
+  height: 10rem;
+  padding: 5px;
+  outline: none;
+  border: none;
+  border-bottom: 1px solid rgba(255, 217, 0, 0.363);
+  margin: 5px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-family: inherit;
+  color: #556e9f;
+  letter-spacing: ".5px" !important;
+}
+.input:focus,
+.hidden:focus {
+  background-color: rgba(255, 217, 0, 0.101);
+}
+.password {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  top: 55%;
+}

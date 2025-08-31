@@ -1,0 +1,28 @@
+.headerAutheticated {
+  display: flex;
+  align-items: center;
+  height: 10vh;
+  padding-inline: 10px;
+  justify-content: space-between;
+}
+
+.headerAutheticated {
+  background-color: #dba8492c;
+  display: flex;
+}
+
+.profile {
+  display: flex;
+}
+.profile span:nth-child(2) {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.headerAutheticated img {
+  height: 50px;
+}
+@media only screen and (max-width: 600px) {
+  .headerAutheticated img {
+    height: 30px;
+  }
+}

@@ -1,0 +1,239 @@
+.customerForm {
+  padding: 1rem;
+
+  display: flex;
+  /* width: 100%; */
+  flex-direction: column;
+}
+.mouTable {
+  max-width: 100%;
+  overflow: scroll;
+  width: 100%;
+  font-size: 10px;
+}
+
+.mouTable tr:hover {
+  /* background-color: #f4f4f4; */
+}
+.labContainer:hover .ocDelete {
+  display: flex;
+}
+.ocDelete {
+  display: none;
+}
+.otherCharges:hover .ocDelete {
+  display: flex;
+}
+.mouTable th {
+  z-index: 10;
+}
+.mouTable td,
+.mouTable th {
+  padding-inline: 0px;
+  border-color: #f4f4f4;
+}
+.mouTable::-webkit-scrollbar,
+.mouTable table::-webkit-scrollbar {
+  display: none !important;
+}
+.timelineTable {
+  background-color: white !important;
+}
+.chip {
+  cursor: pointer;
+  font-size: 10px;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 3px;
+  border-radius: 5px;
+}
+
+.chip:hover {
+  background-color: var(--gold);
+  color: white;
+}
+.table {
+  width: 100%;
+}
+.tableRow {
+  /* padding: 5px; */
+}
+
+.img {
+  display: none;
+}
+.particlar:hover .instruction {
+  display: inline-flex;
+  gap: 0;
+}
+
+.instruction {
+  display: none;
+  cursor: pointer;
+  /* display: flex; */
+  /* gap: 5px; */
+}
+.printBtn {
+  display: flex;
+  justify-content: space-between;
+  width: 99%;
+
+  gap: 10px;
+  margin: 5px;
+}
+.button {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+.td {
+  /* z-index: 9999; */
+}
+.addBtn {
+  cursor: pointer;
+}
+.diamondTbl {
+  width: 60%;
+  border: 1px solid rgb(20, 105, 67);
+}
+.newmouToggle {
+  display: flex;
+}
+.deleteColourstone {
+  position: absolute;
+  top: 1rem;
+  cursor: pointer;
+}
+.printOnly {
+  display: none;
+}
+.printPdfContainer {
+  display: none;
+}
+
+/* PRINT */
+@media print {
+  /* @page {
+
+    size: A4;
+    
+  } */
+  @page {
+    margin: 0;
+    size: auto;
+    color: black !important;
+  }
+  .addIns {
+    display: none;
+  }
+  .newmouToggle {
+    display: none;
+  }
+  .addBtn {
+    display: none;
+  }
+
+  .img {
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0.5rem;
+    color: black;
+  }
+  .deleteIcon {
+    display: none;
+  }
+  .addBtn {
+    display: none;
+  }
+  .printBtn {
+    display: none !important;
+  }
+
+  .print_section {
+    all: unset;
+    box-sizing: border-box;
+    width: 100%;
+    /* margin: auto; */
+  }
+  .mouTable {
+    all: unset;
+
+    width: 100% !important;
+    margin: auto;
+  }
+  .mouTable th {
+    background-color: rgb(255, 227, 175);
+
+    border: 1px solid black;
+  }
+  .mouTable thead {
+    border-collapse: collapse;
+  }
+  .mouTable td {
+    border: 1px solid black;
+    border-collapse: collapse;
+  }
+  .diamondTbl thead {
+    z-index: 99999999999999999;
+    background-color: rgb(255, 227, 175);
+  }
+
+  .labourTable {
+    width: 95%;
+    margin-top: 2rem;
+    border: 1px solid black !important;
+  }
+
+  .returnPolicy {
+    margin-top: 2rem;
+    width: 95%;
+  }
+
+  .payment {
+    margin-top: 2rem;
+  }
+  .payment tr {
+    border: none !important;
+  }
+  .particlar td {
+    border: none;
+  }
+  .info tr td {
+    border: none;
+  }
+  .log {
+    display: none;
+  }
+
+  .timelineTable tr {
+    width: auto;
+  }
+  .selectCol {
+    display: none;
+  }
+  /*  */
+  .addBtn {
+    display: none;
+  }
+  .noPrint {
+    display: none;
+  }
+  .printOnly {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-top: 0.3rem;
+  }
+  .printPdfContainer {
+    display: block;
+  }
+  .delete {
+    display: none;
+  }
+  .pdf {
+    display: flex;
+  }
+}

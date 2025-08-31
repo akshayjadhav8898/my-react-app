@@ -1,0 +1,15 @@
+.table {
+  overflow-x: auto;
+}
+.table::-webkit-scrollbar {
+  display: none;
+}
+
+.selectTag {
+  all: unset;
+  cursor: pointer;
+  width: 7rem;
+  border: 1px solid black;
+  padding: 5px;
+  border-radius: 1rem;
+}

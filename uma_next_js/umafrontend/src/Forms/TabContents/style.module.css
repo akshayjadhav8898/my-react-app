@@ -1,0 +1,116 @@
+.container {
+  display: flex;
+  justify-content: center;
+}
+.subContainer {
+  /* margin-top: 0.6rem; */
+  box-sizing: border-box;
+  margin: 1rem;
+  /* border: 1px solid red; */
+  display: flex;
+  gap: 1rem;
+  width: 47%;
+  align-items: center;
+}
+/* .subContainer input[type="text"] {
+  border-bottom: 1px solid black;
+} */
+.subContainer > :first-child {
+  font-size: 1rem;
+  color: #556e9f;
+  /* color: var(--gold); */
+}
+.subContainer input {
+  cursor: pointer;
+}
+.lablInp {
+  display: flex;
+  align-items: center;
+}
+.lablInp input {
+  accent-color: var(--gold);
+}
+.lablInp label {
+  font-size: 0.8rem;
+  accent-color: var(--gold);
+}
+.subContainer button {
+  all: unset;
+  cursor: pointer;
+  background-color: #b49d88;
+  padding: 0.9em;
+  color: black;
+  border-radius: 25px;
+}
+.subContainer button:hover {
+  background: #d3c7bc;
+}
+/* .delete {
+  display: none;
+} */
+
+.delete {
+  /* width: 24px; Reserve space for the icon */
+  visibility: hidden; /* Hide it without removing space */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid red;
+}
+/* .rowss:hover .delete {
+  display: flex;
+} */
+.rowss:hover .delete {
+  visibility: visible; /* Show icon on hover */
+}
+
+@media (max-width: 900px) {
+  .subContainer {
+    margin-top: 1rem;
+    /* margin: 1rem; */
+    /* border: 1px solid red; */
+    display: flex;
+
+    gap: 1rem;
+    width: 90%;
+    align-items: center;
+  }
+}
+.kycContainer {
+  width: 98%;
+}
+.saveBtn {
+  /* width: 100%; */
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+}
+.mfgSaveBtn {
+  display: flex;
+  gap: 0.3rem;
+  cursor: pointer;
+}
+.MFGbtn {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+
+  width: 97%;
+  padding: 10px;
+}
+.addBtn {
+  cursor: pointer;
+}
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media print {
+  .addBtn {
+    display: none;
+  }
+  .diamondTbl thead {
+    background-color: rgb(198, 239, 226);
+  }
+}

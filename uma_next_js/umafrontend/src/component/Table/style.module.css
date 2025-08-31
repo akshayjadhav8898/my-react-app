@@ -1,0 +1,34 @@
+.title {
+  font-size: 12px;
+}
+
+.tableContainer {
+  margin: 10px;
+  width: 100%;
+  height: 100%;
+  overflow: scroll;
+  /* position: relative; */
+  /* color: red !important; */
+}
+
+.tableContainer::-webkit-scrollbar {
+  display: none;
+}
+.icon {
+  cursor: pointer;
+}
+.clearFilter {
+  cursor: pointer;
+}
+.tagContainer {
+  /* color: rebeccapurple; */
+}
+.table {
+  overflow-x: auto !important;
+  /* white-space: nowrap !important;  */
+  max-width: 100% !important;
+}
+.table::-webkit-scrollbar {
+  height: 8px;
+  display: block !important;
+}

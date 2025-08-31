@@ -1,0 +1,38 @@
+.container {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  width: 100%;
+
+  /*  */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+.checkConatiner {
+  display: flex;
+  gap: 0.5rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  /*  */
+  width: 180px;
+  text-align: center;
+  padding: 5px;
+  /* border: 1px solid #ccc; */
+  /* background-color: #f8f9fa; */
+}
+.checkUncheck {
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+}
+.check {
+  background-color: var(--gold);
+}
+.btn {
+  width: 100%;
+  display: flex;
+
+  /* justify-content: flex-end; */
+}

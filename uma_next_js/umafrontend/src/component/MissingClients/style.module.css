@@ -1,0 +1,27 @@
+.container {
+  border: 1px solid red;
+  overflow-x: scroll;
+}
+
+/* .table {
+  width: 100%;
+} */
+
+.fields {
+  display: flex;
+  /* flex-wrap: wrap; */
+  width: 100%;
+}
+.width {
+  width: 50rem;
+}
+.flex {
+}
+.field {
+  border: 1px solid salmon;
+  border-radius: 8px;
+}
+.tr {
+  padding: 1rem !important;
+  margin: 1rem;
+}

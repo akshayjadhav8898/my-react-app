@@ -1,0 +1,60 @@
+.customerListHeader {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.3rem;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  width: 100%;
+  color: var(--gold);
+  background-color: var(--black);
+}
+
+.filter {
+  cursor: pointer;
+}
+.missingClinet {
+  display: flex;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 2s;
+}
+/* .missingClinet:hover {
+  scale: 1.1;
+  color: aquamarine;
+} */
+.download {
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 2s;
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+}
+/* .download:hover {
+  scale: 1.1;
+  color: aquamarine;
+} */
+
+.lableType {
+  display: flex;
+  height: 100% !important;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem;
+  gap: 1rem;
+}
+
+.lbl {
+  border: 1px solid var(--gold);
+  padding: 10px;
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: all 3s;
+  text-align: center;
+}
+/* .lbl:hover {
+  scale: 1.1;
+} */

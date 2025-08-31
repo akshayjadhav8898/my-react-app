@@ -1,0 +1,39 @@
+.pieChartContainer {
+  margin: 0.8rem;
+  width: 33%;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 20px; /* Add some padding around the chart */
+  background-color: #f9f9f9; /* Light background to contrast the chart */
+  background-color: var(--forth-color);
+  /* border: 1px solid #e0e0e0; Subtle border */
+  border-radius: 12px; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow for elevation */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  transition: all 2s ease;
+}
+
+/* .pieChartContainer:hover {
+  scale: 1.02;
+  cursor: pointer;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+} */
+
+.pieChartHeading {
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  color: var(--gold);
+  margin-bottom: 10px; /* Space between title and chart */
+}
+
+@media (max-width: 768px) {
+  .pieChartContainer {
+    width: 100%; /* Full width for smaller screens */
+    height: auto;
+  }
+}

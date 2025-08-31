@@ -1,0 +1,25 @@
+.tableContainer {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    padding: 1rem;
+}
+.textarea {
+    width: 90%;
+    outline: none;
+    border: 1px solid rgba(128, 128, 128, 0.33);
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 12px;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 1rem;
+}
+
+.container p {
+    font-size: 12px;
+}

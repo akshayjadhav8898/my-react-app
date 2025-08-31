@@ -1,0 +1,45 @@
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+
+  height: 2.5rem;
+  min-width: 10rem;
+  max-width: 15rem;
+  justify-content: center;
+  position: relative;
+}
+/* 10,15 */
+.title {
+  font-size: 12px;
+  display: flex;
+  gap: 2px;
+}
+
+.input,
+.hidden {
+  padding: 5px;
+  outline: none;
+  border: none;
+  border-bottom: 1px solid rgba(255, 217, 0, 0.363);
+  margin: 5px;
+  border-radius: 5px;
+  font-size: 12px;
+
+  color: #556e9f;
+  letter-spacing: ".5px" !important;
+}
+.input:focus,
+.hidden:focus {
+  background-color: rgba(255, 217, 0, 0.101);
+}
+.password {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  top: 55%;
+}
+.input[type="number"]::-webkit-outer-spin-button,
+.input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none; /* Remove spinner */
+  margin: 0; /* Remove margin */
+}

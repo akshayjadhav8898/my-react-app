@@ -1,0 +1,12 @@
+.hide {
+  display: none;
+}
+.flex {
+  display: flex;
+}
+.folder {
+  transition: all 300ms ease-out;
+}
+.folder:hover {
+  scale: 1.2;
+}

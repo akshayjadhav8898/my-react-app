@@ -1,0 +1,14 @@
+.logHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 2rem;
+}
+.deleteBtn {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: all 3s;
+}
+.deleteBtn:hover {
+  scale: 1.3;
+}

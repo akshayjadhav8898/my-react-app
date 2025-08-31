@@ -1,0 +1,82 @@
+.MulLabelPrintContainer {
+  display: none;
+  background-image: url("/label_baground.jpg") !important;
+}
+
+@media print {
+  .MulLabelPrintContainer {
+    font-family: "Playfair Display", serif;
+    display: flex;
+    flex-direction: column;
+    width: 100vw; /* changed from 100% to fill full width of viewport */
+    height: 100vh;
+    box-sizing: border-box;
+    color: black;
+    font-size: 0.8rem;
+    padding: 1rem;
+    gap: 2rem;
+
+    background-image: url("/label_baground.jpg") !important;
+    background-size: 100% 100% !important; /* ✅ Force exact stretch both directions */
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .sec1 {
+    width: 65%;
+  }
+  .labelTitle {
+    font-weight: 600;
+    font-size: 1rem;
+  }
+  .laeblTo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .toSection {
+    display: flex;
+    gap: 0.5rem;
+    width: 100%;
+    pad: 0.5rem;
+  }
+  .logoContainer {
+    margin-top: 1rem;
+    width: 35%;
+    height: auto;
+  }
+  .logoContainer img {
+    width: 100%;
+    padding: 2px;
+  }
+  .infoRow {
+    display: flex;
+    align-items: flex-start; /* Aligns text to the top */
+    gap: 0.5rem; /* Adds spacing between label and text */
+  }
+
+  .infoRow p:first-child {
+    width: 5rem;
+    min-width: 5rem; /* Ensures label width does not shrink */
+    flex-shrink: 0;
+  }
+
+  .addressText {
+    flex: 1; /* Allows it to take up remaining space */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal; /* Ensures text wraps naturally */
+    max-width: 100%; /* Prevents overflow */
+  }
+  .fromSection {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    /* border: 1px solid red; */
+  }
+  .fromContent {
+    width: 65%;
+    /* border: 1px solid black; */
+  }
+}

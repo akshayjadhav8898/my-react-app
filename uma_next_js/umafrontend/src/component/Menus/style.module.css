@@ -1,0 +1,23 @@
+.Menus {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    user-select: none;
+    -webkit-user-select: none;
+}
+.Menus span {
+    /* font-weight: 500; */
+    font-size: 0.9rem;
+    color: var(--gold);
+    cursor: pointer;
+}
+
+.Menus ul li {
+    padding-left: 25px;
+    padding-block: 2px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+.Menus ul li:hover {
+    color: var(--gold);
+}

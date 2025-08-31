@@ -1,0 +1,24 @@
+/* table {
+  color: red;
+} */
+
+@media print {
+  tr {
+    /* background: none !important; */
+    border: 1px solid black !important;
+  }
+  thead {
+    /* background: none !important; */
+  }
+  th {
+    background: none !important;
+    border: 1px solid black !important;
+  }
+  td {
+    background: none !important;
+    border: 1px solid black !important;
+  }
+  table {
+    /* color: green !important; */
+  }
+}

@@ -1,0 +1,106 @@
+.container {
+    position: relative;
+    margin-inline: 0.5rem;
+    min-height: 2.5rem;
+    flex-shrink: 1;
+    border-radius: 5px;
+    display: flex;
+    /* border: 1px solid red; */
+}
+.toggle {
+    border: 1px solid var(--text-primary-color);
+    border-radius: 3px;
+    cursor: pointer;
+    padding: 8px;
+    margin-right: 0.5rem;
+}
+
+.input {
+    height: 0;
+    width: 0;
+    visibility: hidden;
+}
+.toggleContainer {
+    width: 100%;
+    top: 10px;
+    align-items: center;
+    display: flex;
+}
+.input:checked + div .toggle {
+    background-color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.label {
+    margin-left: 10px;
+    color: var(--text-primary-color);
+    font-size: 0.8rem;
+
+    text-transform: capitalize;
+}
+
+.error {
+    border: 1px solid rgba(255, 0, 0, 0.678);
+    box-shadow: 2px 0px 16px -4px rgba(255, 0, 0, 0.62);
+    -webkit-box-shadow: 2px 0px 16px -4px rgba(255, 0, 0, 0.62);
+    -moz-box-shadow: 2px 0px 16px -4px rgba(255, 0, 0, 0.62);
+    animation: shake 0.5s both;
+}
+@keyframes shake {
+    0% {
+        transform: translateX(-5px);
+    }
+    50% {
+        transform: translateX(5px);
+    }
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+@media only screen and (max-width: 1200px) {
+    .container {
+        flex-grow: 1;
+    }
+}
+
+.slider {
+    position: relative;
+    cursor: pointer;
+    min-width: 2rem;
+    height: 14px;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--placeholder-color);
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+    border-radius: 30px;
+    border: 1px solid grey;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 13px;
+    aspect-ratio: 1;
+    top: 0px;
+    left: 0px;
+    bottom: 4px;
+    background-color: var(--forth-color);
+    -webkit-transition: 0.4s;
+    transition: 0.2s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: var(--primary-color);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+input:checked + .slider:before {
+    -webkit-transform: translateX(19px);
+    -ms-transform: translateX(19px);
+    transform: translateX(19px);
+}

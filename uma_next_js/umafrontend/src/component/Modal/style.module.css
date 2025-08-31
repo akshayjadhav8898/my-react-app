@@ -1,0 +1,69 @@
+.modalContainer {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -55%);
+  min-width: 900;
+  visibility: var(--visible);
+  scroll-behavior: smooth;
+  animation: animate2 0.3s ease-in forwards;
+  z-index: var(--index);
+}
+
+.modalContainer > div {
+  position: absolute;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  max-height: 95%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -55%);
+  background-color: var(--forth-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-items: center;
+  width: var(--maxWidht);
+  cursor: default !important;
+  animation: animate 0.3s ease-in forwards;
+  outline-offset: 1px;
+  border: 2px solid rgba(128, 128, 128, 0.211);
+  outline: 2px solid rgba(128, 128, 128, 0.14);
+}
+
+@keyframes animate {
+  to {
+    transform: translate(-50%, -50%);
+  }
+}
+
+@keyframes animate2 {
+  to {
+    transform: translate(-50%, -50%);
+  }
+}
+.modalContainer > div::-webkit-scrollbar {
+  visibility: hidden;
+  width: 0;
+}
+
+.modalHeader {
+  cursor: default !important;
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  width: 100%;
+  border-bottom: 1px solid var(--gold);
+  font-size: 1rem;
+  font-weight: bold;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  background-color: var(--forth-color);
+}
+.modalHeader > * {
+  padding-inline: 10px;
+}

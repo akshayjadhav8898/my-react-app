@@ -1,0 +1,60 @@
+.container {
+  margin: 10px;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.scrollContainer {
+  width: 98%;
+  overflow-x: auto;
+}
+
+.table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+/* Sticky header columns */
+.stickyHeader1 {
+  position: sticky;
+  left: 0;
+  background-color: rgb(255, 227, 175); /* Ensure this is set */
+  z-index: 3; /* Higher than td's z-index */
+}
+.stickyHeader2 {
+  position: sticky;
+  left: 100px; /* Adjust based on column width */
+  background-color: rgb(255, 227, 175);
+  z-index: 3;
+}
+.stickyHeader3 {
+  position: sticky;
+  left: 200px;
+  background-color: rgb(255, 227, 175);
+  z-index: 3;
+}
+
+/* Sticky body columns */
+.cellHeader {
+  position: relative;
+}
+.stickyCell1 {
+  position: sticky;
+  left: 0;
+  background-color: var(--black);
+  z-index: 2;
+}
+.stickyCell2 {
+  position: sticky;
+  left: 100px;
+  background-color: var(--black);
+  z-index: 2;
+}
+.stickyCell3 {
+  position: sticky;
+  left: 200px;
+  background-color: var(--black);
+  z-index: 2;
+}

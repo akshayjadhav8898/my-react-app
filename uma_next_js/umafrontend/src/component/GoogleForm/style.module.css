@@ -1,0 +1,26 @@
+.formContainer {
+  margin: 2rem;
+  max-width: auto;
+  /* min-height: 90%; */
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 1rem;
+}
+.modalForm {
+  display: flex;
+  width: 100%;
+  height: 15vw;
+  /* border: 1px solid red; */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+}
+.modalForm input[type="button"] {
+  width: 30%;
+  cursor: pointer;
+}
+.modalForm input[type="button"]:hover {
+  background: #bc7e56;
+}

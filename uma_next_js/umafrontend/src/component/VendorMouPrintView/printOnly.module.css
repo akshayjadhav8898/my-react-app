@@ -1,0 +1,29 @@
+.printView {
+  font-size: 13px;
+  color: black;
+  margin-top: 1rem;
+}
+
+.printTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.printTable th,
+.printTable td {
+  padding: 6px;
+  border: 1px solid black;
+  text-align: left;
+}
+
+@media screen {
+  .printView {
+    display: none; /* hide in screen view */
+  }
+}
+
+@media print {
+  .printView {
+    display: block;
+  }
+}

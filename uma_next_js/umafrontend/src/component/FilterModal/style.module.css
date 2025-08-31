@@ -1,0 +1,68 @@
+.container {
+  width: 20rem;
+  top: 3.8rem;
+  min-height: 10rem;
+  left: 0px;
+  background-color: var(--secondary-color);
+  color: var(--white);
+  padding-bottom: 2rem;
+  border-radius: 10px;
+
+  /* Enable scrolling only inside the container */
+  max-height: 50vh; /* Adjust height dynamically */
+  overflow-y: auto; /* Enables scroll when content exceeds max-height */
+  overflow-x: hidden;
+
+  z-index: 100000000;
+  /*  */
+}
+
+/* Ensure header and bottomHeader remain sticky */
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 4px;
+  position: sticky;
+  top: 0;
+  background-color: var(--secondary-color);
+  z-index: 10;
+  cursor: pointer;
+}
+
+.bottomHeader {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+  background-color: var(--secondary-color);
+  border-radius: 10px;
+  z-index: 10;
+  padding: 0.5rem; /* Add padding for better spacing */
+}
+
+.bottomHeader:hover {
+  cursor: pointer;
+}
+/* Custom scrollbar for container */
+.container::-webkit-scrollbar {
+  width: 8px; /* Width of the scrollbar */
+}
+
+/* Track (the background of the scrollbar) */
+.container::-webkit-scrollbar-track {
+  background: #2c2c2c; /* Dark background (change as per your theme) */
+  border-radius: 10px;
+}
+
+/* Handle (the draggable part of scrollbar) */
+.container::-webkit-scrollbar-thumb {
+  background: #888; /* Scrollbar handle color */
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+.container::-webkit-scrollbar-thumb:hover {
+  background: #555; /* Darker shade on hover */
+}

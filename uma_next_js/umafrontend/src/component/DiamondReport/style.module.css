@@ -1,0 +1,9 @@
+.printContainer {
+  display: none;
+}
+@media print {
+  .printContainer {
+    display: flex;
+    flex-direction: column;
+  }
+}

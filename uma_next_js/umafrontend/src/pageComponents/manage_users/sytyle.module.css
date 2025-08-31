@@ -1,0 +1,15 @@
+.tableContainer {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    padding: 1rem;
+}
+.form {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+    padding: 1rem;
+    flex-wrap: wrap;
+}

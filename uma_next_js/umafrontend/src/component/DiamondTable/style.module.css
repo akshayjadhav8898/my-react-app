@@ -1,0 +1,14 @@
+.diamondTbl {
+  width: 100% !important;
+}
+
+@media print {
+  .diamondTbl thead {
+    background-color: rgb(255, 227, 175);
+    font-weight: bold;
+  }
+
+  .trr {
+    font-weight: bold !important;
+  }
+}

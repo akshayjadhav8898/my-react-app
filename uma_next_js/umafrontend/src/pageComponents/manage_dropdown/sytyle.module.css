@@ -1,0 +1,36 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 1rem;
+}
+.tableContainer {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  max-height: 77vh;
+  margin-top: 1rem;
+  overflow-x: hidden;
+  overflow: auto;
+}
+.tableContainer table {
+}
+.tableContainer table tr:nth-child(1) {
+  position: sticky;
+  top: 0px;
+}
+.tableContainer::-webkit-scrollbar {
+  display: none;
+}
+.textarea {
+  width: 90%;
+  outline: none;
+  border: 1px solid rgba(128, 128, 128, 0.33);
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 12px;
+}
+
+.container p {
+  font-size: 12px;
+}

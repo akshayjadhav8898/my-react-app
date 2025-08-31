@@ -1,0 +1,36 @@
+.tag {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  /* border: 1px solid rgb(64, 148, 22); */
+  border-radius: 20px;
+  background-color: var(--color);
+  top: 0.4rem;
+  left: 6rem;
+  cursor: pointer;
+  z-index: 9999;
+  pointer-events: none;
+}
+.tooltip {
+  visibility: hidden;
+  width: max-content;
+  /* background-color: black; */
+  color: white;
+  text-align: center;
+  padding: 5px;
+  border-radius: 4px;
+  position: absolute;
+  bottom: 150%; /* Position above text */
+  left: 60%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  white-space: nowrap;
+  font-size: 1rem;
+  pointer-events: auto;
+}
+.tag:hover .tooltip {
+  visibility: visible;
+  opacity: 1;
+  z-index: 100000;
+}

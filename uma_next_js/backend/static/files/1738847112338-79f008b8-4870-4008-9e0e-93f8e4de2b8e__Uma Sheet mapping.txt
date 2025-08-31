@@ -1,0 +1,19 @@
+Sheet mapping for Address
+
+addressType  ->addressType$1
+addressLine1 ->addressLine1$1
+addressLine2 ->addressLine2$1
+country      ->country$1
+city	     ->	city$1			
+state	     ->	state$1
+
+
+
+Sheet mapping for Contact
+
+
+name_1		->name_2	
+contact_no_1	->contact_no_2
+mail_1		->mail_2	
+address_1	->address_2
+designation_1	->designation_2

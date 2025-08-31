@@ -1,0 +1,328 @@
+.customerForm {
+  padding: 1rem;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+}
+.mouTable {
+  max-width: 100%;
+  overflow: scroll;
+  width: 100%;
+  font-size: 10px;
+}
+
+.mouTable tr:hover {
+  /* background-color: #f4f4f4; */
+}
+.mouTable th {
+  z-index: 10;
+}
+.mouTable td,
+.mouTable th {
+  padding-inline: 0px;
+  border-color: #f4f4f4;
+}
+.mouTable::-webkit-scrollbar,
+.mouTable table::-webkit-scrollbar {
+  display: none !important;
+}
+.timelineTable {
+  background-color: white !important;
+}
+.chip {
+  cursor: pointer;
+  font-size: 10px;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 3px;
+  border-radius: 5px;
+}
+
+.chip:hover {
+  background-color: var(--gold);
+  color: white;
+}
+.table {
+  width: 100%;
+}
+.tableRow {
+  /* padding: 5px; */
+}
+
+.img {
+  display: none;
+}
+
+/* ---------------------------style for print-------------------------------------- */
+
+/* @media print {
+    @page {
+      margin: 10mm;
+    }
+  
+    .img {
+      display: block;
+    }
+  
+    .printBtn {
+      display: none !important;
+    }
+  
+    .diamondTbl {
+      max-width: 200mm !important;
+      border: 2px solid black;
+    }
+    .tblSpan {
+      width: 70%;
+    }
+    .diamondTbl th {
+      background-color: lightblue;
+      border: 1px solid black;
+  
+    }
+    .diamondTbl tr td {
+      border: 1px solid black;
+    }
+    .mouTable td,
+    .mouTable th {
+      padding-inline: 0px;
+      border-color: #141212;
+      width: 15px;
+    }
+    .mouTable table {
+      width: 250mm;
+    }
+    .labourTable {
+      margin-top: 4.9rem;
+    }
+    .labourTable th {
+    }
+  
+    .returnTable {
+      margin-top: 2rem;
+    }
+    .text {
+      text-align: center;
+    }
+    .td td {
+      border: 1px solid black;
+      padding: 2px;
+    }
+    .td td input {
+      width: 90%;
+    }
+  
+    .timelineTable {
+      background-color: white !important;
+    }
+    .chip {
+      cursor: pointer;
+      font-size: 10px;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 3px;
+      border-radius: 5px;
+    }
+  
+    .chip:hover {
+      background-color: var(--gold);
+      color: white;
+    }
+    .table {
+      width: 100%;
+    }
+    .info tr td {
+      border: none;
+    }
+    .log {
+      display: none;
+    }
+    .timelineTable {
+      margin-top: 7rem;
+    }
+    .payment {
+      margin-top: 3rem;
+      margin-bottom: 3rem;
+    }
+  } */
+
+/* NEW STYLES  FOR PRINT */
+
+/* @media print {
+    @page {
+      margin: 10mm;
+    }
+  
+    .img {
+      display: block;
+    }
+  
+    .printBtn {
+      display: none !important;
+    }
+  
+    .diamondTbl {
+      max-width: 100% !important;
+      border: 2px solid black;
+    }
+    .diamondTbl th {
+      background-color: lightblue;
+      border: 1px solid black;
+    }
+  
+    .diamondTbl tr td {
+      border: 1px solid black;
+    }
+    .mouTable td,
+    .mouTable th {
+      padding-inline: 0px !important;
+      border-color: #141212;
+    }
+    .mouTable table {
+      width: 100% !important;
+      border: 2px solid red;
+    }
+    .labourTable {
+      margin-top: 4.9rem;
+      width: 23rem;
+    }
+  
+    .returnTable {
+      margin-top: 2rem;
+    }
+    .text {
+      text-align: center;
+    }
+    .td td {
+      border: 1px solid black;
+      padding: 2px;
+    }
+    .td td input {
+      width: 90% !important;
+    }
+  
+    .timelineTable {
+      background-color: white !important;
+    }
+    .chip {
+      cursor: pointer;
+      font-size: 10px;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 3px;
+      border-radius: 5px;
+    }
+  
+    .chip:hover {
+      background-color: var(--gold);
+      color: white;
+    }
+    .table {
+      width: 100%;
+    }
+    .info tr td {
+      border: none;
+    }
+    .log {
+      display: none;
+    }
+    .timelineTable {
+      margin-top: 7rem;
+    }
+    .payment {
+      margin-top: 3rem;
+      margin-bottom: 3rem;
+    }
+  
+  } */
+
+@media print {
+  @page {
+    /* margin: 10px; */
+  }
+
+  .img {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .deleteIcon {
+    display: none;
+  }
+  .addBtn {
+    display: none;
+  }
+  .printBtn {
+    display: none !important;
+  }
+
+  .print_section {
+    all: unset;
+    box-sizing: border-box;
+    /* border: 2px solid red; */
+    width: 98%;
+    margin: auto;
+  }
+  .mouTable {
+    all: unset;
+    /* border: 2px solid black; */
+
+    width: 98% !important;
+    margin: auto;
+  }
+  .mouTable th {
+    background-color: rgb(198, 239, 226);
+    /* width: 95%; */
+    border: 1px solid black;
+  }
+  .mouTable thead {
+    /* border: 1px solid black; */
+    border-collapse: collapse;
+  }
+  .mouTable td {
+    border: 1px solid black;
+    border-collapse: collapse;
+  }
+  .diamondTbl th {
+    z-index: 99999999999999999;
+    background-color: rgb(198, 239, 226);
+  }
+
+  /* table ---2 */
+
+  .labourTable {
+    width: 95%;
+    margin-top: 2rem;
+    border: 1px solid black !important;
+  }
+
+  /* table ---3 */
+  .returnPolicy {
+    margin-top: 2rem;
+    width: 95%;
+  }
+
+  /* table--4 */
+  .payment {
+    margin-top: 2rem;
+  }
+  .payment tr {
+    border: none !important;
+  }
+  .particlar td {
+    border: none;
+  }
+  .info tr td {
+    border: none;
+  }
+  .log {
+    display: none;
+  }
+
+  /* table ---5 */
+  .timelineTable tr {
+    width: auto;
+  }
+
+  /* added new */
+}

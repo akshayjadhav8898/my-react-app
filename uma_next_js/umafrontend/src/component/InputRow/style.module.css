@@ -1,0 +1,13 @@
+.inputRow {
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: var(--align);
+}
+
+.inputRow > * {
+  flex-grow: 1;
+  max-width: max(8rem, calc(((100 / var(--col)) * 0.98) * 1%)) !important;
+}

@@ -1,0 +1,64 @@
+.toastContainer {
+  position: absolute;
+  right: 0px;
+  top: 0;
+  background: rgb(0, 0, 0);
+  padding: 1rem;
+  min-width: 15rem;
+  border-top-left-radius: 5px;
+  border-bottom: 5px solid white;
+  animation: animate 1s ease-in-out;
+  z-index: 5;
+}
+@keyframes animate {
+  0% {
+    right: -100%;
+  }
+  70% {
+    right: 5%;
+  }
+  100% {
+    right: 0%;
+  }
+}
+.title {
+  margin-top: 5px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  white-space: nowrap;
+  color: white;
+}
+.message {
+  font-size: 0.8rem;
+  white-space: nowrap;
+  color: white;
+}
+.progress {
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 5px;
+  width: 0%;
+  animation: animateProgress 3s ease-in 1s both;
+}
+@keyframes animateProgress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+.success {
+  background-color: rgb(5, 65, 5);
+}
+.successDiv {
+  background-color: rgb(35, 145, 35);
+}
+.danger {
+  background-color: red;
+}
+
+.dangerDiv {
+  background-color: rgb(246, 71, 71);
+}

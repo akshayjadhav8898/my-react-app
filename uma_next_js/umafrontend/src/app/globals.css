@@ -1,0 +1,487 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: center;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+  box-sizing: border-box;
+  color: #556e9f;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  overflow: hidden;
+  transition: all 0.5s;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+* {
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  margin-bottom: 10px;
+}
+table td {
+  padding-inline: 15px;
+}
+table td span {
+  padding-inline: 15px;
+}
+.appContainer {
+  position: relative;
+  overflow: hidden;
+  /* width: 100%; */
+  display: flex;
+  height: 88vh;
+}
+:root {
+  --gold: #bfa065;
+  --forth-color: white;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.appContainer {
+  flex: 1;
+  padding: 10px;
+}
+
+.authenticatedView {
+  display: flex;
+  flex-direction: column;
+}
+
+select {
+  appearance: none;
+}
+
+.profile {
+  display: flex;
+}
+.profile span:nth-child(2) {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* ================Customers=============== */
+.customersContainer {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-y: scroll;
+}
+.ddn::-webkit-scrollbar,
+.customersContainer::-webkit-scrollbar {
+  display: none;
+}
+
+/* -==========================TABLE================ */
+table {
+  overflow: scroll;
+  font-size: 12px;
+  position: relative;
+}
+table::-webkit-scrollbar {
+  display: none;
+}
+table tr td,
+table tr th {
+  padding-block: 5px;
+  min-width: 5rem;
+  text-align: center;
+  border: 1px solid rgba(230, 230, 230, 0.658);
+}
+
+table tr:hover {
+  background-color: rgba(191, 160, 101, 0.144);
+}
+/* table tbody tr:nth-child(1) {
+    position: sticky;
+    top: -1;
+} */
+
+table tr th {
+  background-color: rgb(255, 227, 175);
+  padding: 10px;
+  /* color: white; */
+  color: rgba(72, 72, 72, 0.836);
+  font-weight: 600;
+  /* background-color: #fff; */
+}
+
+/* ======================Customer Form =======================*/
+
+.activeTab {
+  z-index: 1;
+}
+
+.active {
+  transition: all 0.3s;
+  border: 1px solid color-mix(in lab, var(--gold) 20%, transparent 80%);
+  border-bottom: 1px solid transparent;
+  color: var(--gold);
+  font-size: 0.8rem;
+}
+.inActiveTab {
+  position: absolute;
+  visibility: hidden;
+}
+
+table td,
+table td {
+  max-width: 10rem;
+}
+
+/* Removed css----------------------------------------------------------------- */
+.busyButton {
+  background-color: rgba(128, 128, 128, 0.336);
+  color: white;
+  animation: busyButton infinite linear forwards;
+  cursor: not-allowed;
+  display: flex;
+  justify-content: center;
+}
+.title {
+  font-size: 12px;
+}
+.tableContainer {
+  padding: 10px;
+  width: 100%;
+  height: 100%;
+  overflow: scroll;
+}
+
+.tableContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.deleteModal {
+  padding-top: 1rem;
+  width: 100%;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 5px;
+}
+.deleteModal > div {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  padding-top: 5px;
+  height: 2.5rem;
+  min-width: 10rem;
+  max-width: 15rem;
+  justify-content: center;
+}
+
+.input,
+input,
+.hidden {
+  padding: 5px;
+  outline: none;
+  border: none;
+  border-bottom: 1px solid rgba(255, 217, 0, 0.363);
+  margin: 5px;
+  border-radius: 5px;
+  font-size: 12px;
+  color: #556e9f;
+  letter-spacing: ".5px" !important;
+}
+.input:focus,
+input:focus,
+.hidden:focus {
+  background-color: rgba(255, 217, 0, 0.101);
+}
+
+.header,
+.headerAutheticated {
+  display: flex;
+  align-items: center;
+  height: 10vh;
+  padding-inline: 10px;
+  justify-content: space-between;
+}
+/* #bfa06515 */
+.headerAutheticated {
+  background-color: #bfa06515;
+  display: flex;
+}
+
+.inputRow {
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ============================LOADER COMPONENT ==================================*/
+.loader {
+  padding: 3px;
+  width: 30%;
+  aspect-ratio: 1;
+  border: 4px solid grey;
+  border-left: 4px solid rgb(196, 0, 0);
+  outline: 1px solid rgb(78, 78, 78);
+  transform-origin: center;
+  border-radius: 50%;
+  animation: animate 1s infinite linear;
+}
+@keyframes animate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ddnListOption {
+  padding: 5px !important;
+}
+.ddnListOption:hover {
+  background-color: gold;
+}
+
+.customerForm {
+  padding: 1rem;
+  display: flex;
+  width: 100%;
+  height: 25rem;
+  flex-direction: column;
+}
+.mouTable {
+  max-width: 100%;
+  overflow: scroll;
+  width: 100%;
+  font-size: 10px;
+}
+.mouTable tr:hover {
+  background-color: #f4f4f4;
+}
+
+.mouTable td,
+.mouTable th {
+  padding-inline: 0px;
+  border-color: #f4f4f4;
+}
+.mouTable::-webkit-scrollbar,
+.mouTable table::-webkit-scrollbar {
+  display: none !important;
+}
+.timelineTable {
+  background-color: white !important;
+}
+.chip {
+  cursor: pointer;
+  font-size: 10px;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 3px;
+  border-radius: 5px;
+}
+
+.chip:hover {
+  background-color: var(--gold);
+  color: white;
+}
+.fullFlex {
+  padding: 1rem;
+  display: flex;
+  height: 100%;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+.row {
+  display: flex;
+  width: 100%;
+  gap: 5px;
+  justify-content: center;
+}
+[data-theme="dark"] {
+  --banner-color: #e68200;
+  --primary-color: #333333;
+  --secondary-color: #454545;
+  --tertiary-color: #f7f7f7;
+  --forth-color: #141414;
+  --text-primary-color: #777777;
+  --placeholder-color: rgba(109, 109, 109, 0.527);
+  --heading-color: #2c2c2c;
+  --button-color: #777777;
+  --border: 1px solid red;
+  --disabled-color: #a2a0a0;
+  --disabled-bg: #dddddd;
+  --selected-row: rgba(141, 80, 0, 0.194);
+  --gold: #bf9f65;
+  --white: #ffffff;
+  --black: #000000;
+}
+/* #bf9f65; */
+[data-theme="light"] {
+  --gold: #bf9f65;
+  --banner-color: #e68200;
+  --primary-color: #333333;
+  --secondary-color: #e4e4e4;
+  --tertiary-color: #f7f7f7;
+  --forth-color: #ffffff;
+  --text-primary-color: #777777;
+  --placeholder-color: rgba(109, 109, 109, 0.527);
+  --heading-color: #555555;
+  --button-color: #777777;
+  --border: 1px solid red;
+  --disabled-color: #a2a0a0;
+  --disabled-bg: #dddddd;
+  --selected-row: rgba(141, 80, 0, 0.194);
+  --black: #ffffff;
+
+  --white: #141414;
+}
+[data-theme="dark"] body {
+  background-color: rgb(0, 0, 0);
+}
+@media only screen and (max-width: 600px) {
+  html {
+    font-size: 12px;
+  }
+}
+/* bfa06515 */
+
+.menu {
+  position: relative;
+  width: var(--width);
+  padding: 10px;
+  background-color: #dba8492c;
+  height: 90vh;
+  transition: all 0.5s;
+}
+.hamburger {
+  position: absolute;
+  cursor: pointer;
+  top: -18px;
+  left: 5px;
+}

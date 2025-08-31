@@ -1,0 +1,75 @@
+.mouTableContainer {
+  position: relative;
+  width: 100% !important;
+}
+
+.addBtn {
+  color: var(--gold);
+  cursor: pointer;
+  position: absolute;
+  top: -1.5rem;
+  right: 0;
+}
+.vendorMoutbl {
+  /* position: relative; */
+}
+.moutbl {
+  margin-top: 1.5rem;
+  width: 100% !important;
+}
+.logContainer {
+  width: 100% !important;
+}
+.termsContaier {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.deleteBtn {
+  display: none;
+}
+.terms:hover .deleteBtn {
+  margin-left: 1rem;
+  color: red;
+  display: inline-block;
+}
+.saveBtnContainer {
+  display: flex;
+  gap: 0.7rem;
+  width: 99%;
+  justify-content: end;
+  margin-bottom: 2rem;
+}
+.saveBtnContainer * {
+  cursor: pointer;
+}
+.termAddBtn {
+  display: flex;
+  color: var(--gold);
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+.printMou {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 1rem;
+    border: 1px solid black;
+    size: auto;
+    color: black !important;
+    padding: 0.5rem;
+  }
+  .printMou {
+    display: block;
+  }
+  .logContainer,
+  .saveBtnContainer,
+  .addBtn,
+  .actions,
+  .termAddBtn {
+    display: none;
+  }
+}

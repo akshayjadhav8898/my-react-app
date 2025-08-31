@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem;
+  justify-content: flex-end;
+}
+
+.buttons {
+  cursor: pointer;
+  display: flex;
+  gap: 0.3rem;
+}
+.buttons:hover {
+  color: var(--gold);
+}

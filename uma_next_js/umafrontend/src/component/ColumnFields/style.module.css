@@ -1,0 +1,13 @@
+.check {
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 1px solid black;
+  cursor: pointer;
+  border-radius: 10px;
+  /* background-color: var(--secondary-color); */
+}
+.subContainer {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: 1rem;
+}

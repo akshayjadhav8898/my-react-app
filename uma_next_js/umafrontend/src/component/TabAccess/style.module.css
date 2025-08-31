@@ -1,0 +1,20 @@
+.tbl::-webkit-scrollbar {
+  /* display: none; */
+}
+
+/* Optional: Customize the scrollbar */
+.tbl::-webkit-scrollbar {
+  height: 8px;
+}
+
+.tbl::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 4px;
+}
+
+.tbl::-webkit-scrollbar-thumb:hover {
+  background: var(--banner-color);
+}
+.tbl {
+  margin-bottom: 1rem;
+}
